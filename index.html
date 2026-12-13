@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf5">
+  <title>FOX LINGO | Your daily space to explore English</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="topbar">
+    <div class="brand"><span>FOX</span> LINGO</div>
+    <button class="settings" aria-label="Settings" disabled>⚙</button>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="mascot-placeholder" aria-label="Mascota pendiente de integrar">🦊</div>
+    <p class="eyebrow">A LITTLE ENGLISH, EVERY DAY</p>
+    <h1>WELCOME TO <span>FOX LINGO</span></h1>
+    <p class="tagline">Your daily space to explore English.</p>
+    <button class="primary" id="discoverBtn">Discover your phrase of the day</button>
+    <p class="note">Learn a useful expression, understand how it works, and try it yourself.</p>
+  </section>
+
+  <section class="phrase-panel hidden" id="phrasePanel" aria-live="polite">
+    <button class="back" id="closeBtn">← Back to home</button>
+    <figure class="phrase-image">
+      <img src="assets/piece-of-cake.svg" alt="Illustration of a slice of cake">
+    </figure>
+    <p class="eyebrow">DAILY PHRASE · IDIOM</p>
+    <h2>Piece of cake</h2>
+    <p class="meaning">Significa que algo es muy fácil.</p>
+
+    <div class="examples">
+      <h3>Examples</h3>
+      <p><b>1.</b> The test was a piece of cake.<br><span>El examen fue muy fácil.</span></p>
+      <p><b>2.</b> Don't worry. This task is a piece of cake.<br><span>No te preocupes. Esta tarea es muy fácil.</span></p>
+      <p><b>3.</b> For her, speaking in public is a piece of cake.<br><span>Para ella, hablar en público es muy fácil.</span></p>
+    </div>
+
+    <div class="quiz">
+      <h3>Quick check</h3>
+      <p>What does “a piece of cake” mean?</p>
+      <div class="answers">
+        <button class="answer" data-correct="false">Something expensive</button>
+        <button class="answer" data-correct="true">Something very easy</button>
+        <button class="answer" data-correct="false">A difficult situation</button>
+      </div>
+      <p class="feedback" id="feedback"></p>
+    </div>
+    <button class="primary" id="anotherBtn">Discover another phrase</button>
+  </section>
+
+  <nav class="bottom-nav">
+    <button disabled>History <small>Coming soon</small></button>
+    <button disabled>Vocabulary <small>Coming soon</small></button>
+    <button disabled>Fox Games <small>Coming soon</small></button>
+  </nav>
+  <footer>© <span id="year"></span> FOX LINGO · Learn at your own pace.</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
