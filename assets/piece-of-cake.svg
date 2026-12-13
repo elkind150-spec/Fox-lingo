@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff5e9"/><stop offset="1" stop-color="#f7d9c2"/></linearGradient><linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fff8df"/><stop offset="1" stop-color="#e9b978"/></linearGradient></defs>
+<rect width="1200" height="620" fill="url(#bg)"/>
+<circle cx="980" cy="115" r="90" fill="#fff" opacity=".28"/><circle cx="190" cy="500" r="120" fill="#fff" opacity=".24"/>
+<ellipse cx="600" cy="495" rx="330" ry="42" fill="#a85e36" opacity=".13"/>
+<path d="M330 420 L480 175 Q495 150 520 177 L845 420 Z" fill="#8d4b2b"/>
+<path d="M330 420 L480 175 Q495 150 520 177 L845 420 Z" fill="#f0c58c" opacity=".8"/>
+<path d="M480 175 Q495 150 520 177 L845 420 L690 420 Z" fill="url(#cream)"/>
+<path d="M330 420 L480 175 Q495 150 520 177 L520 420 Z" fill="#d88c4e"/>
+<path d="M330 420 L845 420 L815 465 L360 465 Z" fill="#f7e6c4"/>
+<path d="M330 420 L845 420 L815 465 L360 465 Z" fill="#fff1d5" opacity=".75"/>
+<path d="M465 210 Q490 185 514 213 Q540 239 566 215 Q590 192 612 222" fill="none" stroke="#fff8e8" stroke-width="24" stroke-linecap="round"/>
+<path d="M470 180 Q490 145 520 175" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+<circle cx="510" cy="154" r="22" fill="#c85c20"/><path d="M510 132 C490 100 468 117 487 146" fill="#e87935"/>
+<g fill="#fff" opacity=".8"><circle cx="930" cy="360" r="8"/><circle cx="270" cy="220" r="6"/><path d="M900 210 l9 18 18 9 -18 9 -9 18 -9 -18 -18 -9 18 -9z"/></g>
+<text x="600" y="555" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#9c6546" letter-spacing="5">A LITTLE TREAT FOR YOUR ENGLISH</text>
+</svg>
