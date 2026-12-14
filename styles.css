@@ -35,3 +35,73 @@ h3{font-size:17px;margin:0 0 12px}
 .answer:hover{border-color:var(--orange)}.answer.correct{border-color:#4c9a68;background:#f0faf3}.answer.incorrect{border-color:#d66b5e;background:#fff3f1}
 .feedback{min-height:20px;font-weight:700;font-size:13px}
 @media(max-width:600px){.page{padding:18px}.hero{padding:38px 0}.phrase-panel{padding:22px 18px}.phrase-image{height:190px}.bottom-nav{gap:8px}.bottom-nav button{padding:10px 13px}}
+
+
+/* FULL SCREEN: DAILY PHRASE */
+.phrase-screen:not(.hidden) {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  width: 100%;
+  min-height: 100vh;
+  height: 100vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 35px 24px 50px;
+  background: #fffaf5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* LARGE PHRASE IMAGE */
+.phrase-screen img {
+  display: block;
+  width: min(100%, 760px);
+  max-height: 390px;
+  object-fit: cover;
+  border-radius: 22px;
+  margin: 15px auto 28px;
+}
+
+/* PHRASE CONTENT */
+.phrase-screen h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 10px auto 22px;
+  color: #292522;
+}
+
+.phrase-screen p {
+  max-width: 760px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* ANSWER OPTIONS */
+.phrase-screen .answer {
+  display: block;
+  width: min(100%, 560px);
+  margin: 10px auto;
+  padding: 16px 20px;
+  border: 1px solid #eee0d5;
+  border-radius: 14px;
+  background: white;
+  color: #292522;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.phrase-screen .answer:hover {
+  border-color: #e87935;
+}
+
+.phrase-screen .answer.correct {
+  background: #e6f5eb;
+  border-color: #218653;
+}
+
+.phrase-screen .answer.incorrect {
+  background: #fff0ed;
+  border-color: #c65b43;
+}
