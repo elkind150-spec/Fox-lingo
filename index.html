@@ -1,5 +1,174 @@
 
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FOX LINGO</title><link rel="stylesheet" href="styles.css"></head><body><main class="site">
-<header class="topbar"><a class="brand" href="#"><span>FOX</span> LINGO</a><button class="settings" disabled>⚙</button></header>
-<section class="home-screen" id="homeScreen"><div class="mascot">🦊</div><p class="eyebrow">A LITTLE ENGLISH, EVERY DAY</p><h1>WELCOME TO <span>FOX LINGO</span></h1><p class="tagline">Your daily space to explore English.</p><button class="primary" id="discoverBtn">Discover your phrase of the day</button><p class="note">Learn a useful expression, understand how it works, and try it yourself.</p><nav class="bottom-nav"><button disabled>History <small>Coming soon</small></button><button disabled>Vocabulary <small>Coming soon</small></button><button disabled>Fox Games <small>Coming soon</small></button></nav></section>
-<section class="phrase-screen hidden" id="phraseScreen"><div class="phrase-topbar"><button class="back" id="closeBtn">← Back to home</button><span class="phrase-type">DAILY PHRASE · IDIOM</span></div><div class="phrase-layout"><div><img class="phrase-image" src="assets/piece-of-cake.svg" alt="A slice of cake illustrating Piece of cake"></div><div class="content"><p class="eyebrow">TODAY'S EXPRESSION</p><h2>Piece of cake</h2><section class="example"><h3>Example</h3><p>“I thought the English test would be difficult, but it was a piece of cake. I finished it in just ten minutes!”</p><small>Use the context to guess the meaning.</small></section><section id="quiz"><h3>What does this phrase mean?</h3><div class="answers"><button class="answer" data-correct="false">A. Something very expensive</button><button class="answer" data-correct="true">B. Something very easy to do</button><button class="answer" data-correct="false">C. Something that tastes sweet</button><button class="answer" data-correct="false">D. Something that takes a long time</button></div><p id="feedback" role="status"></p></section><section class="definition hidden" id="definition"><b>✓ That's correct!</b><h3>Meaning</h3><p>“Piece of cake” significa que algo es muy fácil de hacer o conseguir.</p><p class="extra"><b>Another example:</b> “Don't worry about the exercise. It's a piece of cake.”</p><button class="primary" id="anotherBtn">Back to home</button></section></div></div></section><footer>© <span id="year"></span> FOX LINGO · Learn at your own pace.</footer></main><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOX LINGO</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main class="site">
+
+    <header class="topbar">
+      <a class="brand" href="#">
+        <span>FOX</span> LINGO
+      </a>
+      <button class="settings" disabled>⚙</button>
+    </header>
+
+    <!-- HOME SCREEN -->
+    <section class="home-screen" id="homeScreen">
+
+      <div class="mascot">🦊</div>
+
+      <p class="eyebrow">A LITTLE ENGLISH, EVERY DAY</p>
+
+      <h1>WELCOME TO <span>FOX LINGO</span></h1>
+
+      <p class="tagline">
+        Your daily space to explore English.
+      </p>
+
+      <!-- LEVEL SELECTOR -->
+      <div class="level-selector">
+        <label for="levelSelect">
+          CHOOSE YOUR ENGLISH LEVEL
+        </label>
+
+        <select id="levelSelect">
+          <option value="A1">A1 · Beginner</option>
+          <option value="A2">A2 · Elementary</option>
+          <option value="B1" selected>B1 · Intermediate</option>
+          <option value="B2">B2 · Upper Intermediate</option>
+          <option value="C1">C1 · Advanced</option>
+          <option value="C2">C2 · Proficiency</option>
+        </select>
+      </div>
+
+      <button class="primary" id="discoverBtn">
+        Discover your phrase of the day
+      </button>
+
+      <p class="note">
+        Learn a useful expression, understand how it works, and try it yourself.
+      </p>
+
+      <nav class="bottom-nav">
+        <button disabled>
+          History
+          <small>Coming soon</small>
+        </button>
+
+        <button disabled>
+          Vocabulary
+          <small>Coming soon</small>
+        </button>
+
+        <button disabled>
+          Fox Games
+          <small>Coming soon</small>
+        </button>
+      </nav>
+
+    </section>
+
+    <!-- DAILY PHRASE SCREEN -->
+    <section class="phrase-screen hidden" id="phraseScreen">
+
+      <div class="phrase-topbar">
+        <button class="back" id="closeBtn">
+          ← Back to home
+        </button>
+
+        <span class="phrase-type" id="phraseType">
+          DAILY PHRASE · B1
+        </span>
+      </div>
+
+      <div class="phrase-layout">
+
+        <div>
+          <img
+            class="phrase-image"
+            src="piece-of-cake.svg"
+            alt="A slice of cake illustrating Piece of cake"
+          >
+        </div>
+
+        <div class="content">
+
+          <p class="eyebrow">TODAY'S EXPRESSION</p>
+
+          <h2>Piece of cake</h2>
+
+          <section class="example">
+            <h3>Example</h3>
+
+            <p>
+              “I thought the English test would be difficult,
+              but it was a piece of cake. I finished it in just ten minutes!”
+            </p>
+
+            <small>
+              Use the context to guess the meaning.
+            </small>
+          </section>
+
+          <section id="quiz">
+            <h3>What does this phrase mean?</h3>
+
+            <div class="answers">
+              <button class="answer" data-correct="false">
+                A. Something very expensive
+              </button>
+
+              <button class="answer" data-correct="true">
+                B. Something very easy to do
+              </button>
+
+              <button class="answer" data-correct="false">
+                C. Something that tastes sweet
+              </button>
+
+              <button class="answer" data-correct="false">
+                D. Something that takes a long time
+              </button>
+            </div>
+
+            <p id="feedback" role="status"></p>
+          </section>
+
+          <section class="definition hidden" id="definition">
+            <b>✓ That's correct!</b>
+
+            <h3>Meaning</h3>
+
+            <p>
+              “Piece of cake” significa que algo es muy fácil de hacer o conseguir.
+            </p>
+
+            <p class="extra">
+              <b>Another example:</b>
+              “Don't worry about the exercise. It's a piece of cake.”
+            </p>
+
+            <button class="primary" id="anotherBtn">
+              Back to home
+            </button>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> FOX LINGO · Learn at your own pace.
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
